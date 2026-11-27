@@ -1,3 +1,0 @@
-```console
-DELETE /promql-tutorial
-```

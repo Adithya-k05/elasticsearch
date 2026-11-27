@@ -1,9 +1,0 @@
-{
-    "dynamic": "false",
-    "properties": {
-        "id": { "type": "keyword" }
-    },
-    "_source": {
-        "enabled": false
-    }
-}

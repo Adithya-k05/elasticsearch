@@ -1,3 +1,0 @@
-env:
-  DEFAULT_ENV_VAR: "default"
-  OVERRIDDEN_ENV_VAR: "default"

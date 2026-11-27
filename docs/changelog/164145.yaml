@@ -1,5 +1,0 @@
-area: ES|QL
-issues: []
-pr: 164145
-summary: "Add JSON query plans to EXPLAIN, PROFILE, and plan logs"
-type: enhancement

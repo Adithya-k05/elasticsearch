@@ -1,7 +1,0 @@
-{
-  "dynamic": "flattened",
-  "properties": {
-    "@timestamp": { "type": "date" },
-    "n": { "type": "nested" }
-  }
-}

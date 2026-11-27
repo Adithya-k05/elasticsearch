@@ -1,9 +1,0 @@
-{
-    "dynamic": "false",
-    "properties": {
-        "id": { "type": "keyword" }
-    },
-    "_source": {
-        "excludes": ["deep", "objarr"]
-    }
-}

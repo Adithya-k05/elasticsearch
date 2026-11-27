@@ -1,5 +1,0 @@
-area: ES|QL
-issues: []
-pr: 166468
-summary: Additional Block accessors to improve Arrow serialization performance
-type: enhancement

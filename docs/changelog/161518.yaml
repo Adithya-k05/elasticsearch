@@ -1,5 +1,0 @@
-area: Snapshot/Restore
-issues: []
-pr: 161518
-summary: Fail repo analysis on deprecated config
-type: enhancement

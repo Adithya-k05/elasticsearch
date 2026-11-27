@@ -1,5 +1,0 @@
-area: Snapshot/Restore
-issues: []
-pr: 164984
-summary: Improve `RepositoryData` write queueing
-type: enhancement

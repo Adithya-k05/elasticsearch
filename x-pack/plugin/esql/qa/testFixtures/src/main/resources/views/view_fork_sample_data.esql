@@ -1,2 +1,0 @@
-FROM sample_data
-| FORK (WHERE event_duration > 2000000) (WHERE event_duration <= 2000000)

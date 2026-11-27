@@ -1,5 +1,0 @@
-area: ES|QL
-issues: []
-pr: 165685
-summary: Only KEEP and DROP reach the keys of _unmapped_fields under LOAD_ALL
-type: enhancement
